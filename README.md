@@ -7,14 +7,15 @@ This repository only holds the installers. Download the latest version from **[s
 | System | File |
 | --- | --- |
 | Windows 10 / 11 (64-bit) | `Simmuse-Setup-Windows-x64.exe` |
-| macOS | Coming soon |
-| Linux | Coming soon |
+| macOS (Apple silicon, M1 or newer) | `Simmuse-macOS-arm64.dmg` |
+| Linux (64-bit, Ubuntu/Debian and similar) | `Simmuse-Linux-x86_64.AppImage` or `Simmuse-Linux-amd64.deb` |
 
 ## Before you install
 
 - **Beta software.** Expect rough edges and please report problems.
-- **Not yet code-signed.** Windows may show "Windows protected your PC". Choose **More info → Run anyway** only if you downloaded the file from simmuse.pro or this page.
-- **Check the file (optional).** Each release includes `SHA256SUMS.txt`. In PowerShell: `Get-FileHash .\Simmuse-Setup-Windows-x64.exe`
+- **Not yet code-signed.** Windows may show "Windows protected your PC" (choose **More info → Run anyway**), and on a Mac, right-click the app and choose **Open** the first time. If macOS says the app is "damaged", run `xattr -cr /Applications/Simmuse.app` in Terminal. Only do this if you downloaded the file from simmuse.pro or this page.
+- **Check the file (optional).** Each release includes `SHA256SUMS.txt`. In PowerShell: `Get-FileHash .\Simmuse-Setup-Windows-x64.exe`; on Mac/Linux: `shasum -a 256 <file>`.
+- **Problems?** [Open an issue](../../issues/new) or email sajuraiteam@gmail.com. Never include your API key.
 - **You need your own AI key** — for example a free Google Gemini key. It is stored only on your computer, encrypted by your system's keychain, and sent only to that AI provider.
 
 ## Credits
